@@ -62,22 +62,16 @@ export default function App() {
   return (
     <div className="app">
       <header className="dx-header">
-        <a className="dx-home" href="/" aria-label="Home">
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M3 10.5 12 3l9 7.5" />
-            <path d="M5 9.5V21h14V9.5" />
-          </svg>
-        </a>
         <div className="dx-title-block">
-          <h1 className="dx-title">GSI Exam Mind Maps</h1>
+          <h1 className="dx-title">
+            <a
+              className="dx-title-link"
+              href="https://dong-xuyong.github.io/"
+              aria-label="Back to apps hub"
+            >
+              GSI
+            </a>
+          </h1>
           {view === "map" && topic ? (
             <p className="topbar-topic">
               {topic.code} · {topic.title}
