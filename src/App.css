@@ -10,7 +10,37 @@
 .dx-title-block {
   flex: 1 1 auto;
   min-width: 0;
-  overflow: hidden;
+}
+
+.dx-title-block .dx-title {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+.dx-title-link {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 44px;
+  min-width: 44px;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.dx-title-link:hover,
+.dx-title-link:focus,
+.dx-title-link:active {
+  color: inherit;
+  text-decoration: none;
+}
+
+.dx-title-link:focus-visible {
+  outline: 2px solid var(--dx-accent);
+  outline-offset: 2px;
 }
 
 .topbar-topic {
